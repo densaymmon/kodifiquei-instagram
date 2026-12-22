@@ -12,5 +12,6 @@ Depois de salvar, a página atualiza em alguns minutos.
 Imagens e vídeos dos posts do @kodifiquei, publicados pelo GitHub Pages para o Metricool buscar ao agendar.
 Ao agendar, o Metricool copia os arquivos para os servidores dele.
 
+- `marca/`: logo e ícone da Kodifiquei usados na página de links
 - `kodifiquei/`, `kodifiquei-lavanda/`: posts da empresa
 - `doceartesano/`, `semana-1/`, `semana-2/`, `semana-3/`, `semana-3-lavanda/`: posts do Doce Artesano, um sistema da Kodifiquei
