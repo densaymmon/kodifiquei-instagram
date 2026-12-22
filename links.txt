@@ -1,0 +1,38 @@
+# ============================================================
+#  LINKS DA BIO DA KODIFIQUEI
+#  Edite só este arquivo. A página se monta sozinha a partir dele.
+#
+#  Como funciona:
+#  - Cada botão é um bloco de linhas. Deixe UMA linha em branco
+#    entre um bloco e outro.
+#  - Linhas que começam com # são só explicação e não aparecem.
+#  - Escreva cada campo como  nome: valor
+#
+#  Campos de um botão:
+#    titulo:     texto grande do botão (obrigatório)
+#    descricao:  texto pequeno embaixo (opcional)
+#    link:       endereço que abre ao tocar (sem link = "Em breve")
+#    whatsapp:   número com DDD, só números (no lugar de link)
+#    mensagem:   texto que já vem escrito no WhatsApp (opcional)
+#    destaque:   sim  (deixa o botão lilás, opcional)
+#
+#  Para esconder um botão sem apagar, coloque # na frente das linhas dele.
+# ============================================================
+
+# ---------- Topo da página ----------
+nome: Kodifiquei
+frase: Sistemas que deixam o dia a dia do seu negócio mais simples.
+
+# ---------- Botões (na ordem em que aparecem) ----------
+titulo: Fale com a gente no WhatsApp
+descricao: Tire dúvidas ou peça um sistema para o seu negócio
+whatsapp: 19996867203
+mensagem: Olá! Vim pelo Instagram da Kodifiquei.
+destaque: sim
+
+titulo: Doce Artesano
+descricao: Gestão para confeitarias: pedidos, custos, estoque e catálogo
+link: https://doceartesano.app
+
+titulo: Novos sistemas
+descricao: Outros sistemas para pequenos negócios estão a caminho
